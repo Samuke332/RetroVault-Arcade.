@@ -250,7 +250,7 @@ export default function App() {
   const [gameOverrides, setGameOverrides] = useState([]);
   const [emulatorOverrides, setEmulatorOverrides] = useState([]);
 
-  const hasSavedLocalThemeRef = useRef(Boolean(window.localStorage.getItem('rv_settings_v1')));
+  const hasSavedLocalThemeRef = useRef(Boolean(loadJsonStorage('rv_settings_v1', null)));
   const isOwner = useMemo(() => isOwnerAccount(user), [user]);
   const syncSaveTimerRef = useRef(null);
 
