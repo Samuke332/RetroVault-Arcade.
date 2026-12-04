@@ -43,7 +43,7 @@
     "year": "2020",
     "src": "https://mathadventure1.github.io/slope/slope/index.html",
     "iframe": "<iframe src=\"https://mathadventure1.github.io/slope/slope/index.html\" title=\"Slope 3D\" allowfullscreen loading=\"lazy\"></iframe>",
-    "poster": "/src/assets/images/poster_neon_maze_1796344374247.jpg",
+    "poster": "/src/assets/images/poster_indie_arcade_1796382062003.jpg",
     "controls": "Left / Right arrows or A / D to steer down the neon slope",
     "description": "High-speed 3D WebGL endless ball-rolling downhill obstacle course hosted on GitHub Pages."
   },
@@ -55,7 +55,7 @@
     "year": "2013",
     "src": "/api/gh-game/daleharvey/pacman/master/index.html",
     "iframe": "<iframe src=\"/api/gh-game/daleharvey/pacman/master/index.html\" title=\"HTML5 Pac-Man\" allowfullscreen loading=\"lazy\"></iframe>",
-    "poster": "/src/assets/images/poster_neon_maze_1796344374247.jpg",
+    "poster": "/src/assets/images/poster_retro_tetris_puzzle_1796340310565.jpg",
     "controls": "Arrow keys to navigate the maze, N for New Game, P to Pause",
     "description": "Classic HTML5 Canvas maze chaser with Web Audio sound effects and ghost AI directly from GitHub."
   },
@@ -91,7 +91,7 @@
     "year": "2015",
     "src": "/api/gh-game/dwmkerr/spaceinvaders/master/index.html",
     "iframe": "<iframe src=\"/api/gh-game/dwmkerr/spaceinvaders/master/index.html\" title=\"Space Invaders JS\" allowfullscreen loading=\"lazy\"></iframe>",
-    "poster": "/src/assets/images/poster_space_shooter_1796344373531.jpg",
+    "poster": "/src/assets/images/poster_ultrakill_fps_1796381977149.jpg",
     "controls": "Left / Right arrows to move, Spacebar to fire lasers",
     "description": "Clean vanilla JavaScript & Canvas arcade defender with wave progression and sound effects."
   },
@@ -103,7 +103,7 @@
     "year": "2012",
     "src": "/api/gh-game/dmcinnes/HTML5-Asteroids/master/index.html",
     "iframe": "<iframe src=\"/api/gh-game/dmcinnes/HTML5-Asteroids/master/index.html\" title=\"HTML5 Asteroids\" allowfullscreen loading=\"lazy\"></iframe>",
-    "poster": "/src/assets/images/poster_space_shooter_1796344373531.jpg",
+    "poster": "/src/assets/images/poster_ultrakill_fps_1796381977149.jpg",
     "controls": "Up to thrust, Left/Right to rotate, Space to shoot, F to hyper-jump",
     "description": "Authentic vector-style Canvas Asteroids shooter with UFOs and momentum physics."
   },
@@ -115,7 +115,7 @@
     "year": "2014",
     "src": "/api/gh-game/jackrugile/radius-raid-js13k/master/index.html",
     "iframe": "<iframe src=\"/api/gh-game/jackrugile/radius-raid-js13k/master/index.html\" title=\"Radius Raid\" allowfullscreen loading=\"lazy\"></iframe>",
-    "poster": "/src/assets/images/poster_space_shooter_1796344373531.jpg",
+    "poster": "/src/assets/images/poster_ultrakill_fps_1796381977149.jpg",
     "controls": "WASD to move, Mouse to aim and shoot",
     "description": "Twin-stick neon space shooter built for JS13K with power-ups, upgrades, and particle bursts."
   },
@@ -175,7 +175,7 @@
     "year": "2013",
     "src": "/api/gh-game/wwwtyro/Astray/master/index.html",
     "iframe": "<iframe src=\"/api/gh-game/wwwtyro/Astray/master/index.html\" title=\"Astray 3D Labyrinth\" allowfullscreen loading=\"lazy\"></iframe>",
-    "poster": "/src/assets/images/poster_neon_maze_1796344374247.jpg",
+    "poster": "/src/assets/images/poster_indie_arcade_1796382062003.jpg",
     "controls": "Arrow keys or WASD to tilt the WebGL maze board and roll the ball",
     "description": "Three.js and Box2D WebGL physics marble maze with procedural labyrinth generation."
   },
@@ -199,7 +199,7 @@
     "year": "2019",
     "src": "https://tommalbran.github.io/games/snake/index.html",
     "iframe": "<iframe src=\"https://tommalbran.github.io/games/snake/index.html\" title=\"Arcade Snake HTML5\" allowfullscreen loading=\"lazy\"></iframe>",
-    "poster": "/src/assets/images/poster_neon_maze_1796344374247.jpg",
+    "poster": "/src/assets/images/poster_retro_tetris_puzzle_1796340310565.jpg",
     "controls": "Arrow keys or WASD to steer the snake",
     "description": "Smooth grid-based HTML5 Snake arcade game from TomMalbran's GitHub collection."
   },
