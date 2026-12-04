@@ -1,0 +1,1229 @@
+{
+  "systems": [
+    {
+      "id": "nes",
+      "name": "NES",
+      "fullName": "Nintendo Entertainment System",
+      "era": "1983 · 8-Bit",
+      "core": "fceumm",
+      "altCores": ["fceumm", "nestopia"],
+      "extensions": [".nes", ".fds", ".unf"],
+      "badgeColor": "#dc2626",
+      "games": [
+        {
+          "id": "nes-super-tilt-bro",
+          "title": "Super Tilt Bro. (Smash NES)",
+          "genre": "Nintendo Smash Tribute",
+          "year": "2019",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/super-tilt-bro.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/super-tilt-bro.png",
+          "description": "Fast Super Smash Bros.-inspired 8-bit platform fighter with multi-stage knockouts and rollbacks."
+        },
+        {
+          "id": "nes-nintencat",
+          "title": "NintenCat: The Parody",
+          "genre": "Nintendo Platform Tribute",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/nintencattheparody.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/nintencattheparody.png",
+          "description": "Playful 8-bit Nintendo crossover parody cartridge starring retro platformer bosses and hazards."
+        },
+        {
+          "id": "nes-owlia",
+          "title": "The Legends of Owlia (Zelda Tribute)",
+          "genre": "Zelda-Style Adventure",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/owlia.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/owlia.png",
+          "description": "Zelda-inspired dungeon adventure starring an owl companion with boomerang & puzzle mechanics."
+        },
+        {
+          "id": "nes-nova-squirrel",
+          "title": "Nova the Squirrel (Kirby / Mario Tribute)",
+          "genre": "Nintendo-Style Platformer",
+          "year": "2018",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/novathesquirrel.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/novathesquirrel.png",
+          "description": "Copy-ability NES platformer inspired by Kirby and Super Mario Bros. with secrets and mini-bosses."
+        },
+        {
+          "id": "nes-twin-dragons",
+          "title": "Twin Dragons",
+          "genre": "Action Platformer",
+          "year": "2017",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/twindragons.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/twindragons.png",
+          "description": "Vibrant dragon-rescue platformer with fireballs, bosses, and chiptune soundtrack."
+        },
+        {
+          "id": "nes-indivisible",
+          "title": "Indivisible on NES",
+          "genre": "Action RPG",
+          "year": "2017",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/indivisibleonnes.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/indivisibleonnes.png",
+          "description": "Demake action-RPG prototype featuring axe-jumping and turn-based combat."
+        },
+        {
+          "id": "nes-sir-ababol",
+          "title": "Sir Ababol Remastered",
+          "genre": "Action Platformer",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/sir-ababol-remastered.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/sir-ababol-remastered.png",
+          "description": "Classic 8-bit flip-screen platforming quest remastered for NES hardware."
+        },
+        {
+          "id": "nes-flappybird",
+          "title": "Flappy Bird NES",
+          "genre": "Arcade",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/flappybird.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/flappybird.png",
+          "description": "Authentic 60fps NES cartridge adaptation of the iconic pipe-dodging arcade hit."
+        },
+        {
+          "id": "nes-31in1",
+          "title": "31-in-1 Real Game Multicart",
+          "genre": "Compilation",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/nes-games/master/31in1realgame-multicart.nes",
+          "cover": "https://raw.githubusercontent.com/retrobrews/nes-games/master/31in1realgame-multicart.png",
+          "description": "Authentic 31-game multicartridge packed with classic 8-bit arcade mini-games."
+        }
+      ]
+    },
+    {
+      "id": "snes",
+      "name": "SNES",
+      "fullName": "Super Nintendo Entertainment System",
+      "era": "1990 · 16-Bit",
+      "core": "snes9x",
+      "altCores": ["snes9x", "bsnes"],
+      "extensions": [".sfc", ".smc"],
+      "badgeColor": "#4f46e5",
+      "games": [
+        {
+          "id": "snes-new-super-mario-land",
+          "title": "New Super Mario Land (SNES Homebrew)",
+          "genre": "Mario 4P Platformer",
+          "year": "2019",
+          "romUrl": "https://archive.org/download/nsmlv-1.5_202407/NSMLV1.5.sfc",
+          "cover": "",
+          "description": "Full scratch-built 16-bit SNES remake of Super Mario Land with simultaneous 4-player co-op & remixed OST."
+        },
+        {
+          "id": "snes-megafamily",
+          "title": "Mega Family Bros (Mario Tribute)",
+          "genre": "Mario-Style Platformer",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/snes-games/master/megafamilybros.smc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/snes-games/master/megafamilybros.png",
+          "description": "Classic 16-bit side-scrolling platformer tribute inspired by Super Mario Bros."
+        },
+        {
+          "id": "snes-nwarp",
+          "title": "N-Warp Daisakusen (Smash Tribute)",
+          "genre": "4-Player Arena Fighter",
+          "year": "2008",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/snes-games/master/nwarpdaisakusen.smc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/snes-games/master/nwarpdaisakusen.png",
+          "description": "Chaotic 4-player Super Smash-style arena brawler built natively for Super Nintendo."
+        },
+        {
+          "id": "snes-hilda",
+          "title": "Hilda (Zelda-Style Adventure)",
+          "genre": "Zelda-Style Adventure",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/snes-games/master/hilda.sfc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/snes-games/master/hilda.png",
+          "description": "Top-down 16-bit dungeon adventure inspired by A Link to the Past with bosses and sword combat."
+        },
+        {
+          "id": "snes-furryrpg",
+          "title": "Furry RPG",
+          "genre": "Turn-Based RPG",
+          "year": "2018",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/snes-games/master/furryrpg.sfc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/snes-games/master/furryrpg.png",
+          "description": "16-bit SNES turn-based fantasy RPG featuring party battles, towns, and story quests."
+        },
+        {
+          "id": "snes-superboss",
+          "title": "Super Boss Gaiden",
+          "genre": "Arcade Action",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/snes-games/master/superbossgaiden.sfc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/snes-games/master/superbossgaiden.png",
+          "description": "Humorous 16-bit boss-rush brawler parodying classic game studios."
+        },
+        {
+          "id": "snes-questformoney",
+          "title": "Uwol: Quest for Money",
+          "genre": "Arcade Platformer",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/snes-games/master/questformoney.sfc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/snes-games/master/questformoney.png",
+          "description": "Collect gold coins across 55 gothic mansion chambers before time runs out."
+        },
+        {
+          "id": "snes-rockfall",
+          "title": "Rockfall",
+          "genre": "Puzzle",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/snes-games/master/rockfall.smc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/snes-games/master/rockfall.png",
+          "description": "Boulder Dash-inspired 16-bit cavern puzzle game with smooth SNES scrolling."
+        }
+      ]
+    },
+    {
+      "id": "gb",
+      "name": "GB / GBC",
+      "fullName": "Game Boy & Game Boy Color",
+      "era": "1989 · Handheld",
+      "core": "gambatte",
+      "altCores": ["gambatte"],
+      "extensions": [".gb", ".gbc"],
+      "badgeColor": "#65a30d",
+      "games": [
+        {
+          "id": "gb-legend-of-magikarp",
+          "title": "Pokemon: The Legend of Magikarp",
+          "genre": "Pokemon Fan RPG",
+          "year": "2026",
+          "romUrl": "https://github.com/papielguapo/the-legend-of-magikarp/releases/download/beta-2026-11-15/The.Legend.of.Magikarp.gb",
+          "cover": "",
+          "description": "Open-source fan-made Game Boy Pokemon RPG starring Magikarp with quests and turn-based encounters."
+        },
+        {
+          "id": "gbc-pokedamon",
+          "title": "Pokedamon (Pokemon-Style RPG)",
+          "genre": "Pokemon Monster RPG",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gbc-games/master/pokedamon.gbc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gbc-games/master/pokedamon.png",
+          "description": "Monster-taming Pokemon-inspired handheld RPG crafted natively for Game Boy Color."
+        },
+        {
+          "id": "gbc-himes-quest",
+          "title": "Hime's Quest (Zelda-Style GBC RPG)",
+          "genre": "Zelda-Style Adventure",
+          "year": "2022",
+          "romUrl": "https://archive.org/download/himes-quest_202607/Hime%20Quest.zip",
+          "cover": "https://archive.org/download/himes-quest_202607/Hime%27s%20Quest_thumb.jpg",
+          "description": "Official Game Boy Color Link's Awakening-style dungeon adventure RPG released free for GBC."
+        },
+        {
+          "id": "gb-fnaf-demake",
+          "title": "Five Nights at Freddy's (Game Boy Demake)",
+          "genre": "Horror Port",
+          "year": "2022",
+          "romUrl": "https://archive.org/download/fnaf_gb/fnaf.gb",
+          "cover": "https://archive.org/download/fnaf_gb/00_coverscreenshot_thumb.jpg",
+          "description": "Faithful Game Boy Color survival horror demake with cameras, doors, power meter, and animatronics."
+        },
+        {
+          "id": "gbc-ace-attorney",
+          "title": "Ace Attorney: Phoenix Wright GBC",
+          "genre": "Visual Novel Demake",
+          "year": "2024",
+          "romUrl": "https://archive.org/download/gustavoortencio-ace-attorney-phoenix-wright-gbc-2024-11-10-2024-11-12/gustavoortencio/ace-attorney-phoenix-wright-gbc/files/Ace%20Attorney%20Phoenix%20Wright%20DEMO%201.0.gbc",
+          "cover": "https://archive.org/download/gustavoortencio-ace-attorney-phoenix-wright-gbc-2024-11-10-2024-11-12/gustavoortencio/ace-attorney-phoenix-wright-gbc/cover.png",
+          "description": "Nintendo DS / GBA courtroom classic demade natively for Game Boy Color with cross-examinations."
+        },
+        {
+          "id": "gbc-fable",
+          "title": "Fable: 20th Anniversary Demake",
+          "genre": "Handheld RPG",
+          "year": "2024",
+          "romUrl": "https://archive.org/download/fable-gbc/FableGBC.gbc",
+          "cover": "https://archive.org/download/fable-gbc/Fable%20demake%20game%20intro_thumb.jpg",
+          "description": "Full Game Boy Color demake RPG with Albion towns, combat, and moral choices."
+        },
+        {
+          "id": "gbc-ucity",
+          "title": "U-City (SimCity GBC)",
+          "genre": "City Simulation",
+          "year": "2018",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gbc-games/master/ucity.gbc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gbc-games/master/ucity.png",
+          "description": "Full-featured Game Boy Color city builder inspired by SimCity SNES with disasters and budgets."
+        }
+      ]
+    },
+    {
+      "id": "gba",
+      "name": "GBA",
+      "fullName": "Game Boy Advance",
+      "era": "2001 · 32-Bit",
+      "core": "mgba",
+      "altCores": ["mgba"],
+      "extensions": [".gba", ".bin"],
+      "badgeColor": "#7c3aed",
+      "games": [
+        {
+          "id": "gba-pocketmeat",
+          "title": "Pocket Meat (Pokemon-Style RPG)",
+          "genre": "Pokemon-Style RPG",
+          "year": "2018",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/pocketmeat.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/pocketmeat.png",
+          "description": "Quirky Pokemon-inspired monster-catching RPG adventure built for Game Boy Advance."
+        },
+        {
+          "id": "gba-anguna",
+          "title": "Anguna: Warriors of Virtue (Zelda Tribute)",
+          "genre": "Zelda-Style Action RPG",
+          "year": "2008",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/anguna.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/anguna.png",
+          "description": "Acclaimed Zelda-inspired GBA dungeon crawler with five full dungeons and boss fights."
+        },
+        {
+          "id": "gba-celeste",
+          "title": "Celeste Classic GBA",
+          "genre": "Precision Platformer",
+          "year": "2023",
+          "romUrl": "https://github.com/JeffRuLz/Celeste-Classic-GBA/releases/download/v1.2/Celeste.Classic.v1.2.Homebrew.gba",
+          "cover": "",
+          "description": "Full 60fps Game Boy Advance port of Celeste Classic with air-dashes, strawberries, and summit climbs."
+        },
+        {
+          "id": "gba-minicraft",
+          "title": "Minicraft GBA",
+          "genre": "Survival Sandbox",
+          "year": "2023",
+          "romUrl": "https://github.com/Vulcalien/minicraft-gba/releases/download/2.0/minicraft-gba_2.0.zip",
+          "cover": "",
+          "description": "Complete Game Boy Advance edition of Markus Persson's Minicraft with crafting, mining, and bosses."
+        },
+        {
+          "id": "gba-battlepicross",
+          "title": "Battle Picross (Mario's Picross Tribute)",
+          "genre": "Nintendo Puzzle Tribute",
+          "year": "2007",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/battlepicross.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/battlepicross.png",
+          "description": "Competitive nonogram picture-logic puzzles inspired by Nintendo's Mario's Picross series."
+        },
+        {
+          "id": "gba-gbatactics",
+          "title": "GBA Tactics (Fire Emblem Tribute)",
+          "genre": "Tactical RPG",
+          "year": "2008",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/gbatactics.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/gbatactics.png",
+          "description": "Grid-based tactical strategy RPG inspired by Fire Emblem & Advance Wars."
+        },
+        {
+          "id": "gba-chocobo",
+          "title": "Chocobo World Deluxe",
+          "genre": "Creature RPG",
+          "year": "2006",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/chocoboworlddeluxe.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/chocoboworlddeluxe.png",
+          "description": "Deluxe GBA RPG companion adventure with turn-based monster battles and exploration."
+        },
+        {
+          "id": "gba-goodboy",
+          "title": "Goodboy Advance",
+          "genre": "Puzzle Platformer",
+          "year": "2020",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/goodboyadvance.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/goodboyadvance.png",
+          "description": "Charming sci-fi platformer starring a loyal canine explorer with jetpack upgrades."
+        },
+        {
+          "id": "gba-frogger",
+          "title": "Frogger GBA",
+          "genre": "Arcade Classic",
+          "year": "2005",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/frogger.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/frogger.png",
+          "description": "Faithful portable arcade lane-crosser running at smooth 60fps."
+        },
+        {
+          "id": "gba-pacrun",
+          "title": "Pac-Run GBA",
+          "genre": "Arcade Maze",
+          "year": "2006",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/pacrun.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/pacrun.png",
+          "description": "Fast pellet-chomping maze chase built for Game Boy Advance."
+        }
+      ]
+    },
+    {
+      "id": "nds",
+      "name": "NDS",
+      "fullName": "Nintendo DS",
+      "era": "2004 · Dual Screen",
+      "core": "melonds",
+      "altCores": ["melonds", "desmume"],
+      "extensions": [".nds", ".dsi"],
+      "badgeColor": "#0284c7",
+      "games": [
+        {
+          "id": "nds-smw",
+          "title": "Super Mario World DS (Homebrew Port)",
+          "genre": "Mario Platformer",
+          "year": "2024",
+          "romUrl": "https://github.com/jixovin/super-mario-world-nds/releases/download/v1.0.2/smw-nds.nds",
+          "cover": "",
+          "description": "Native dual-screen Super Mario World Nintendo DS homebrew engine port with touch & D-pad support."
+        },
+        {
+          "id": "nds-portal",
+          "title": "Portal DS (Aperture Science)",
+          "genre": "3D Puzzle",
+          "year": "2023",
+          "romUrl": "https://github.com/Kuratius/portalDS/releases/download/r4/portalDS.nds",
+          "cover": "",
+          "description": "3D first-person portal-gun puzzle game running natively on dual screens."
+        },
+        {
+          "id": "nds-dscraft",
+          "title": "DS-Craft (Voxel Sandbox)",
+          "genre": "Sandbox",
+          "year": "2022",
+          "romUrl": "https://github.com/moltony/ds-craft/releases/download/beta1.7.1/ds-craft-beta1.7.1.nds",
+          "cover": "",
+          "description": "3D voxel block-building survival sandbox crafted for Nintendo DS."
+        },
+        {
+          "id": "nds-gtasands",
+          "title": "San Andreas DS",
+          "genre": "Open World Action",
+          "year": "2023",
+          "romUrl": "https://github.com/sammwyy/gtasands/releases/download/v0.1.0/gtasads.nds",
+          "cover": "",
+          "description": "Open-world 3D city driving and exploration demo on Nintendo DS."
+        },
+        {
+          "id": "nds-touhou",
+          "title": "Touhou DS",
+          "genre": "Bullet Hell",
+          "year": "2024",
+          "romUrl": "https://github.com/asiekierka/TouhouDS/releases/download/v0.9.2-pre/TouhouDS_bundle.nds",
+          "cover": "",
+          "description": "Danmaku bullet-hell shooter utilizing the full vertical DS display."
+        },
+        {
+          "id": "nds-skyjo",
+          "title": "Skyjo DS",
+          "genre": "Card Strategy",
+          "year": "2024",
+          "romUrl": "https://github.com/Warioware64/Skyjo-DS/releases/download/v2.0/skyjo-nds.nds",
+          "cover": "",
+          "description": "Touch-ready tabletop card strategy ported to Nintendo DS."
+        }
+      ]
+    },
+    {
+      "id": "n64",
+      "name": "N64",
+      "fullName": "Nintendo 64",
+      "era": "1996 · 64-Bit",
+      "core": "mupen64plus_next",
+      "altCores": ["mupen64plus_next", "parallel-n64"],
+      "extensions": [".z64", ".n64", ".v64"],
+      "badgeColor": "#059669",
+      "games": [
+        {
+          "id": "n64-jam2024",
+          "title": "N64brew Game Jam 2024 (11-in-1)",
+          "genre": "Nintendo 64 Party 3D",
+          "year": "2024",
+          "romUrl": "https://github.com/n64brew/N64brew-GameJam2024/releases/download/1.2.1/gamejam2024.z64",
+          "cover": "",
+          "description": "11 competitive 3D Mario Party-style N64 minigames on one cartridge including Coin Rush, FurBall, and Larceny."
+        },
+        {
+          "id": "n64-junkrunner",
+          "title": "Junk Runner 64",
+          "genre": "3D N64 Platformer",
+          "year": "2025",
+          "romUrl": "https://archive.org/download/junkrunner64/junkrunner64-3.2.1.z64",
+          "cover": "https://archive.org/download/junkrunner64/junkrunner64_2.webp_thumb.jpg",
+          "description": "Full 3D open-area N64 homebrew action platformer inspired by Banjo-Kazooie and Super Mario 64."
+        },
+        {
+          "id": "n64-raptor",
+          "title": "Raptor: Call of the Shadows 64",
+          "genre": "Vertical Shmup",
+          "year": "2024",
+          "romUrl": "https://github.com/RetroGamer02/raptor-consoles/releases/download/N64-V1.0.0-RC2/Raptor-N64.z64",
+          "cover": "",
+          "description": "Classic 90s vertical jet fighter shooter ported to Nintendo 64."
+        },
+        {
+          "id": "n64-puremetal",
+          "title": "PureMetal 64",
+          "genre": "3D Showcase",
+          "year": "2023",
+          "romUrl": "https://github.com/ajtaji/PureMetal-N64-Demo-Cartridges/releases/download/v1.5/PureMetalDemo.z64",
+          "cover": "",
+          "description": "Interactive 3D RDP graphics and live RSP music cartridge."
+        },
+        {
+          "id": "n64-rspfuzz",
+          "title": "RSP Fuzz 64",
+          "genre": "Synth & Visuals",
+          "year": "2023",
+          "romUrl": "https://github.com/ajtaji/PureMetal-N64-Demo-Cartridges/releases/download/v1.5/RspFuzz.z64",
+          "cover": "",
+          "description": "Real-time N64 audio-visual synthesizer ROM."
+        }
+      ]
+    },
+    {
+      "id": "segaMD",
+      "name": "Genesis",
+      "fullName": "Sega Genesis / Mega Drive",
+      "era": "1988 · 16-Bit",
+      "core": "genesis_plus_gx",
+      "altCores": ["genesis_plus_gx", "picodrive"],
+      "extensions": [".bin", ".md", ".gen"],
+      "badgeColor": "#1d4ed8",
+      "games": [
+        {
+          "id": "md-cavestory",
+          "title": "Cave Story (Mega Drive)",
+          "genre": "Action Adventure",
+          "year": "2019",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/cavestory.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/cavestory.png",
+          "description": "Full 16-bit Sega Genesis port of Studio Pixel's iconic Metroidvania adventure."
+        },
+        {
+          "id": "md-fixitfelix",
+          "title": "Fix-It Felix Jr.",
+          "genre": "Arcade Platformer",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/fixitfelixjr.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/fixitfelixjr.png",
+          "description": "Authentic 16-bit cartridge recreation of the Niceland window-repair arcade cabinet."
+        },
+        {
+          "id": "md-dragonscastle",
+          "title": "Dragon's Castle",
+          "genre": "Action Platformer",
+          "year": "2018",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/dragonscastle.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/dragonscastle.png",
+          "description": "Classic 16-bit Castlevania-inspired side-scrolling adventure."
+        },
+        {
+          "id": "md-goplanes",
+          "title": "Go Planes",
+          "genre": "Aerial Dogfight",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/goplanes.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/goplanes.png",
+          "description": "High-speed arcade biplane shooter built with SGDK."
+        },
+        {
+          "id": "md-ultimatetetris",
+          "title": "Ultimate Tetris MD",
+          "genre": "Puzzle",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/ultimatetetris.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/ultimatetetris.png",
+          "description": "Polished 16-bit falling-block puzzle with Genesis FM soundtrack."
+        },
+        {
+          "id": "md-rickdangerous",
+          "title": "Rick Dangerous MD",
+          "genre": "Action Adventure",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/rickdangerous.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/rickdangerous.png",
+          "description": "Trap-filled tomb explorer ported to Sega Mega Drive."
+        },
+        {
+          "id": "md-ikplus",
+          "title": "IK+ Deluxe",
+          "genre": "Martial Arts Fighter",
+          "year": "2017",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/ikplusdeluxe.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/ikplusdeluxe.png",
+          "description": "Three-fighter karate tournament classic enhanced for Mega Drive."
+        },
+        {
+          "id": "md-nintendont",
+          "title": "30 Years of Nintendon't",
+          "genre": "Action",
+          "year": "2018",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/30yearsofnintendont.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/30yearsofnintendont.png",
+          "description": "Tongue-in-cheek Sega 16-bit arcade tribute packed with Blast Processing flair."
+        },
+        {
+          "id": "md-barbarian",
+          "title": "Barbarian (Mega Drive)",
+          "genre": "Sword Fighter",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/barbarian.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/barbarian.png",
+          "description": "1-on-1 arena sword fighting classic rebuilt for Genesis."
+        },
+        {
+          "id": "md-bareknuckle",
+          "title": "Bare Knuckle Princess",
+          "genre": "Beat 'Em Up",
+          "year": "2017",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/bareknuckleprincesss.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/bareknuckleprincesss.png",
+          "description": "Side-scrolling street brawler inspired by Streets of Rage."
+        },
+        {
+          "id": "md-astroperdido",
+          "title": "Astro Perdido",
+          "genre": "Platformer",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/astroperdido.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/astroperdido.png",
+          "description": "Astronaut exploration platformer with FM synth music."
+        },
+        {
+          "id": "md-bombx",
+          "title": "BombX",
+          "genre": "Arcade Maze",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/md-games/master/bombx.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/md-games/master/bombx.png",
+          "description": "Explosive grid-arena action for Sega Mega Drive."
+        }
+      ]
+    },
+    {
+      "id": "segaMS",
+      "name": "Master System",
+      "fullName": "Sega Master System",
+      "era": "1985 · 8-Bit",
+      "core": "smsplus",
+      "altCores": ["smsplus", "genesis_plus_gx"],
+      "extensions": [".sms"],
+      "badgeColor": "#0ea5e9",
+      "games": [
+        {
+          "id": "sms-astroforce",
+          "title": "Astro Force",
+          "genre": "Space Shmup",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/astroforce.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/astroforce.png",
+          "description": "Horizontal space shooter pushing Master System sprites to the limit."
+        },
+        {
+          "id": "sms-3dcity",
+          "title": "3D City",
+          "genre": "Action",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/3dcity.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/3dcity.png",
+          "description": "Pseudo-3D cityscape racer and obstacle dodger."
+        },
+        {
+          "id": "sms-2048",
+          "title": "2048 SMS",
+          "genre": "Puzzle",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/2048grz.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/2048grz.png",
+          "description": "Addictive tile-merging puzzle on 8-bit Sega hardware."
+        },
+        {
+          "id": "sms-acidreflux",
+          "title": "Acid Reflux",
+          "genre": "Platformer",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/acidreflux.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/acidreflux.png",
+          "description": "Arcade vertical climber with rising acid hazards."
+        },
+        {
+          "id": "sms-astroswab",
+          "title": "Astro Swab",
+          "genre": "Arcade",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/astroswab.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/astroswab.png",
+          "description": "Clean up cosmic slime across vibrant Master System stages."
+        },
+        {
+          "id": "sms-artillery",
+          "title": "Artillery Master 8K",
+          "genre": "Strategy",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/artillerymaster8k.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/artillerymaster8k.png",
+          "description": "Turn-based ballistic tank duel factoring wind and terrain elevation."
+        },
+        {
+          "id": "sms-breadandbutter",
+          "title": "Bread and Butter",
+          "genre": "Platformer",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/breadandbutter.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/breadandbutter.png",
+          "description": "Cozy food-themed 8-bit platformer with crisp level design."
+        },
+        {
+          "id": "sms-blockquest",
+          "title": "Block Quest",
+          "genre": "Puzzle",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/blockquest.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/blockquest.png",
+          "description": "Dungeon-themed sliding block puzzle challenge."
+        },
+        {
+          "id": "sms-colossalcave",
+          "title": "Colossal Cave Adventure",
+          "genre": "Adventure RPG",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/colossalcaveadventure.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/colossalcaveadventure.png",
+          "description": "Classic interactive cave expedition adapted for Master System."
+        },
+        {
+          "id": "sms-datastorm",
+          "title": "Data Storm",
+          "genre": "Shooter",
+          "year": "2017",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/sms-games/master/datastorm.sms",
+          "cover": "https://raw.githubusercontent.com/retrobrews/sms-games/master/datastorm.png",
+          "description": "Defender-style horizontal cyber-shooter on Sega 8-bit."
+        }
+      ]
+    },
+    {
+      "id": "atari2600",
+      "name": "Atari 2600",
+      "fullName": "Atari Video Computer System",
+      "era": "1977 · Classic",
+      "core": "stella2014",
+      "altCores": ["stella2014"],
+      "extensions": [".a26", ".bin"],
+      "badgeColor": "#d97706",
+      "games": [
+        {
+          "id": "a26-halo",
+          "title": "Halo 2600",
+          "genre": "Sci-Fi Action",
+          "year": "2010",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/halo2600.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/halo2600.png",
+          "description": "Ed Fries' legendary 64-screen 4K Atari 2600 demake of Halo: Combat Evolved."
+        },
+        {
+          "id": "a26-hauntedbakery",
+          "title": "Haunted Bakery",
+          "genre": "Arcade Action",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/hauntedbakery.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/hauntedbakery.png",
+          "description": "Spooky arcade chase dodging ghosts inside a haunted pastry shop."
+        },
+        {
+          "id": "a26-kelly",
+          "title": "Kelly Kangaroo",
+          "genre": "Platformer",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/kellykangaroo.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/kellykangaroo.png",
+          "description": "Classic Kangaroo-inspired jumping platformer for Atari VCS."
+        },
+        {
+          "id": "a26-fishy",
+          "title": "Fishy",
+          "genre": "Arcade Survival",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/fishy.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/fishy.png",
+          "description": "Eat smaller fish to grow while avoiding giant predators."
+        },
+        {
+          "id": "a26-emr",
+          "title": "Epic Adventure (EMR)",
+          "genre": "RPG Quest",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/emr.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/emr.png",
+          "description": "Explore enchanted realms and battle monsters on classic 2600 hardware."
+        },
+        {
+          "id": "a26-anguna",
+          "title": "Anguna 2600",
+          "genre": "Dungeon Action",
+          "year": "2015",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/anguna.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/anguna.png",
+          "description": "2600 demake of the Anguna dungeon crawler."
+        },
+        {
+          "id": "a26-bitquest",
+          "title": "BitQuest",
+          "genre": "Adventure",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/bitquest.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/bitquest.png",
+          "description": "Retro quest adventure inspired by classic Adventure."
+        },
+        {
+          "id": "a26-bitquest2",
+          "title": "BitQuest II",
+          "genre": "Adventure",
+          "year": "2016",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/bitquest2.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/bitquest2.png",
+          "description": "Expanded Atari 2600 sequel with new mazes and dragons."
+        },
+        {
+          "id": "a26-dkarcade",
+          "title": "DK Arcade 2600",
+          "genre": "Arcade Platformer",
+          "year": "2013",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/dkarcade2600.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/dkarcade2600.png",
+          "description": "Faithful 4-stage barrel-jumping arcade remake for Atari 2600."
+        },
+        {
+          "id": "a26-flappy",
+          "title": "Flappy the Duck",
+          "genre": "Arcade",
+          "year": "2014",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/flappy_the_duck.bin",
+          "cover": "https://raw.githubusercontent.com/retrobrews/atari2600-games/master/flappy_the_duck.png",
+          "description": "One-button obstacle dodger running on VCS scanline hardware."
+        }
+      ]
+    },
+    {
+      "id": "psx",
+      "name": "PS1 / PSX",
+      "fullName": "Sony PlayStation",
+      "era": "1994 · 32-Bit CD",
+      "core": "pcsx_rearmed",
+      "altCores": ["pcsx_rearmed", "mednafen_psx_hw"],
+      "extensions": [".iso", ".bin", ".cue", ".chd", ".pbp", ".zip"],
+      "badgeColor": "#334155",
+      "games": [
+        {
+          "id": "psx-rawpsx",
+          "title": "Another World (PS1 Port)",
+          "genre": "Cinematic Action",
+          "year": "2023",
+          "romUrl": "https://github.com/fgsfdsfgs/rawpsx/releases/download/r3/rawpsx_demo.iso",
+          "cover": "",
+          "description": "Native PlayStation 1 port of Another World built with PSn00bSDK."
+        },
+        {
+          "id": "psx-3d-demo",
+          "title": "PS1 3D Graphics Showcase",
+          "genre": "3D Action Engine",
+          "year": "2024",
+          "romUrl": "https://github.com/hhaunted88/ps1-graphics-demo/releases/download/v0.7.65/game.iso",
+          "cover": "",
+          "description": "Full PlayStation GTE 3D playable environment ISO."
+        },
+        {
+          "id": "psx-flappy",
+          "title": "Flappy Adventure X",
+          "genre": "Arcade",
+          "year": "2021",
+          "romUrl": "https://archive.org/download/flappy-adventure-x-main/FADVXISO.zip",
+          "cover": "",
+          "description": "PlayStation 1 arcade side-scroller ISO compiled for original hardware."
+        },
+        {
+          "id": "psx-dentro",
+          "title": "Quick & Lame Dentro (PD)",
+          "genre": "Demoscene",
+          "year": "1999",
+          "romUrl": "https://archive.org/download/quick-lame-dentro-1999-paradox-pd/Quick%20%26%20Lame%20Dentro%20(1999)(Paradox)(PD).zip",
+          "cover": "",
+          "description": "Classic 1999 PlayStation public-domain interactive visual disc."
+        },
+        {
+          "id": "psx-nolibgs",
+          "title": "PSX Bare-Metal Suite",
+          "genre": "Arcade Collection",
+          "year": "2022",
+          "romUrl": "https://github.com/ABelliqueux/nolibgs_hello_worlds/releases/download/v0.11/nolibgs_hello_worlds.zip",
+          "cover": "",
+          "description": "Open-source PlayStation 1 interactive demos and sprite engines."
+        }
+      ]
+    },
+    {
+      "id": "psp",
+      "name": "PSP",
+      "fullName": "PlayStation Portable",
+      "era": "2004 · Handheld",
+      "core": "ppsspp",
+      "altCores": ["ppsspp"],
+      "extensions": [".pbp", ".iso", ".cso", ".zip"],
+      "badgeColor": "#1e293b",
+      "games": [
+        {
+          "id": "psp-pspokemon",
+          "title": "PSPokemon (Pokemon Fan RPG)",
+          "genre": "Pokemon Fan RPG",
+          "year": "2012",
+          "romUrl": "https://archive.org/download/pspokemon-v-0.18/PSPokemon-v0.18.zip",
+          "cover": "https://archive.org/download/pspokemon-v-0.18/pic_0006_thumb.jpg",
+          "description": "Playable PlayStation Portable ISO fan-made Pokemon RPG with exploration and battles."
+        },
+        {
+          "id": "psp-spelunky",
+          "title": "Spelunky PSP",
+          "genre": "Roguelike Platformer",
+          "year": "2021",
+          "romUrl": "https://github.com/dbeef/spelunky-psp/releases/download/v0.5/Spelunky_PSP.pbp",
+          "cover": "",
+          "description": "Full PlayStation Portable port of Spelunky Classic with procedural caves and loot."
+        },
+        {
+          "id": "psp-freestop",
+          "title": "FreeStop Final",
+          "genre": "Arcade",
+          "year": "2008",
+          "romUrl": "https://archive.org/download/free-stop-final/FreeStop%20Final.zip",
+          "cover": "",
+          "description": "PSP homebrew action game from the Internet Archive PSP library."
+        },
+        {
+          "id": "psp-powerpad",
+          "title": "PowerPad 1.9f",
+          "genre": "Rhythm & Arcade",
+          "year": "2009",
+          "romUrl": "https://archive.org/download/power-pad-1.9f-psp/PowerPad%201.9f%20psp.zip",
+          "cover": "",
+          "description": "Interactive PSP rhythm-pad and synthesizer challenge."
+        },
+        {
+          "id": "psp-devious",
+          "title": "Devious PSP",
+          "genre": "Puzzle Action",
+          "year": "2008",
+          "romUrl": "https://archive.org/download/devious.-7z/DEVIOUS.zip",
+          "cover": "",
+          "description": "Challenging reflex-puzzle homebrew package for PlayStation Portable."
+        },
+        {
+          "id": "psp-bezier",
+          "title": "Bezier PSP",
+          "genre": "Vector Arcade",
+          "year": "2007",
+          "romUrl": "https://archive.org/download/bezier.7z/bezier.zip",
+          "cover": "",
+          "description": "Smooth vector-curve arcade experience packaged as a PSP EBOOT."
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "name": "Switch",
+      "fullName": "Nintendo Switch (.nro & ARM64 Homebrew)",
+      "era": "2017 · Hybrid Console",
+      "core": "switch-nro",
+      "altCores": ["switch-nro"],
+      "extensions": [".nro", ".nsp", ".xci"],
+      "badgeColor": "#e11d48",
+      "games": [
+        {
+          "id": "sw-cavestory-nx",
+          "title": "Cave Story (NXEngine-Evo)",
+          "genre": "Action Adventure",
+          "year": "2024",
+          "romUrl": "https://github.com/nxengine/nxengine-evo/releases/download/v2.6.5/NXEngine-Evo-v2.6.5-Switch.nro",
+          "cover": "",
+          "description": "Official Nintendo Switch .nro port of Cave Story featuring widescreen support and upgraded audio."
+        },
+        {
+          "id": "sw-segarally-nx",
+          "title": "Sega Rally Championship (Port0r NX)",
+          "genre": "Arcade Racing",
+          "year": "2025",
+          "romUrl": "https://github.com/jacquesdupontd/port0r/releases/download/switch-v0.5.5/Port0r-SegaRally-Switch-v0.5.5.nro",
+          "cover": "",
+          "description": "Native 16:9 Nintendo Switch .nro port of Sega Rally Championship with Joy-Con steering."
+        },
+        {
+          "id": "sw-devilutionx",
+          "title": "DevilutionX (Diablo 1 Switch)",
+          "genre": "Action RPG",
+          "year": "2025",
+          "romUrl": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-switch.nro",
+          "cover": "",
+          "description": "Native ARM64 Nintendo Switch .nro engine port of Diablo with controller-first UI."
+        },
+        {
+          "id": "sw-conker-recomp",
+          "title": "Conker's Bad Fur Day (Switch Recomp)",
+          "genre": "3D Platformer",
+          "year": "2026",
+          "romUrl": "https://github.com/rashevskyv/conker-lr-recomp/releases/download/v0.57.0/conker-lr-recomp-switch-v0.57.zip",
+          "cover": "",
+          "description": "Static Nintendo Switch recompilation package for high-framerate handheld & docked play."
+        },
+        {
+          "id": "sw-dk64-recomp",
+          "title": "Donkey Kong 64 (DK64Recomp-NX)",
+          "genre": "3D Adventure",
+          "year": "2026",
+          "romUrl": "https://github.com/Trinalord777/DK64Recomp-NX/releases/download/v1.1.2/DK64Recomp-NX-v1.1.2.zip",
+          "cover": "",
+          "description": "Native Nintendo Switch static recompilation bringing Donkey Kong 64 to Switch ARM64."
+        },
+        {
+          "id": "sw-botw-unexplored",
+          "title": "Zelda: BOTW Unexplored (Switch)",
+          "genre": "Companion / Tracker",
+          "year": "2024",
+          "romUrl": "https://github.com/lud99/botw-unexplored/releases/download/2.0.0/botw-unexplored.nro",
+          "cover": "",
+          "description": "Native Nintendo Switch .nro companion reading Breath of the Wild save progress for 100% map completion."
+        },
+        {
+          "id": "sw-super-haxagon",
+          "title": "Super Haxagon (Switch ARM64)",
+          "genre": "Rhythm Arcade",
+          "year": "2025",
+          "romUrl": "https://github.com/RedTopper/Super-Haxagon/releases/download/3.9.1/SuperHaxagon-Switch-arm64.zip",
+          "cover": "",
+          "description": "Super Hexagon-inspired open-source Switch homebrew arcade challenge running at 60fps."
+        },
+        {
+          "id": "sw-raptor-nx",
+          "title": "Raptor: Call of the Shadows NX",
+          "genre": "Vertical Shmup",
+          "year": "2025",
+          "romUrl": "https://github.com/RetroGamer02/raptor-consoles/releases/download/MultiSys-V1.0.4/RAPTOR-Switch-V0.5.2.zip",
+          "cover": "",
+          "description": "Nintendo Switch port of the classic Apogee jet combat shooter with Joy-Con controls."
+        },
+        {
+          "id": "sw-fake08",
+          "title": "FAKE-08 Fantasy Console (Switch)",
+          "genre": "PICO-8 Console",
+          "year": "2024",
+          "romUrl": "https://github.com/jtothebell/fake-08/releases/download/v0.0.2.20/FAKE-08.nro",
+          "cover": "",
+          "description": "Nintendo Switch .nro PICO-8 fantasy console running hundreds of indie cartridges."
+        },
+        {
+          "id": "sw-flappybird-nx",
+          "title": "Flappy Bird NX",
+          "genre": "Arcade",
+          "year": "2023",
+          "romUrl": "https://github.com/lud99/FlappyBirdNX/releases/download/v1.0/FlappyBirdNX.nro",
+          "cover": "",
+          "description": "Crisp SDL2 Nintendo Switch .nro arcade port with touchscreen and Joy-Con input."
+        }
+      ]
+    },
+    {
+      "id": "pokemon-hacks",
+      "name": "Pokémon Hacks",
+      "fullName": "Pokémon ROM Hacks & Fan Games",
+      "era": "Gen 1–3 · IPS / BPS + Standalone",
+      "core": "gambatte",
+      "altCores": ["gambatte", "mgba", "ppsspp"],
+      "extensions": [".gb", ".gbc", ".gba", ".ips", ".bps"],
+      "badgeColor": "#eab308",
+      "games": [
+        {
+          "id": "pkhack-magikarp",
+          "title": "Pokemon: The Legend of Magikarp",
+          "genre": "Standalone Fan RPG · Instant Play",
+          "year": "2026",
+          "bootCore": "gambatte",
+          "romUrl": "https://github.com/papielguapo/the-legend-of-magikarp/releases/download/beta-2026-11-15/The.Legend.of.Magikarp.gb",
+          "cover": "",
+          "description": "Open-source standalone Game Boy Pokemon RPG starring Magikarp — boots instantly with no base ROM needed."
+        },
+        {
+          "id": "pkhack-pokedamon",
+          "title": "Pokedamon (GBC Monster RPG)",
+          "genre": "Standalone Fan RPG · Instant Play",
+          "year": "2016",
+          "bootCore": "gambatte",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gbc-games/master/pokedamon.gbc",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gbc-games/master/pokedamon.png",
+          "description": "Standalone Game Boy Color monster-taming Pokemon-style RPG — boots immediately."
+        },
+        {
+          "id": "pkhack-pocketmeat",
+          "title": "Pocket Meat (GBA Monster RPG)",
+          "genre": "Standalone GBA RPG · Instant Play",
+          "year": "2018",
+          "bootCore": "mgba",
+          "romUrl": "https://raw.githubusercontent.com/retrobrews/gba-games/master/pocketmeat.gba",
+          "cover": "https://raw.githubusercontent.com/retrobrews/gba-games/master/pocketmeat.png",
+          "description": "Standalone Game Boy Advance monster-collecting Pokemon tribute — boots immediately."
+        },
+        {
+          "id": "pkhack-pspokemon",
+          "title": "PSPokemon (PSP Fan RPG)",
+          "genre": "Standalone Fan RPG · Instant Play",
+          "year": "2012",
+          "bootCore": "ppsspp",
+          "romUrl": "https://archive.org/download/pspokemon-v-0.18/PSPokemon-v0.18.zip",
+          "cover": "https://archive.org/download/pspokemon-v-0.18/pic_0006_thumb.jpg",
+          "description": "Standalone PlayStation Portable Pokemon fan RPG ISO — boots directly in PPSSPP core."
+        },
+        {
+          "id": "pkhack-yellow-legacy",
+          "title": "Pokémon Yellow Legacy v1.0.10",
+          "genre": "GB/GBC Hack (BPS)",
+          "year": "2024",
+          "bootCore": "gambatte",
+          "baseKey": "yellow",
+          "baseLabel": "Pokémon Yellow (.gb)",
+          "outExt": ".gbc",
+          "patchUrl": "https://github.com/cRz-Shadows/Pokemon_Yellow_Legacy/releases/download/V1.0.10/Pokemon.Yellow.Legacy.V1.0.10.Patches.zip",
+          "patchEntry": "Pokemon Yellow Legacy V1.0.10 Patch.bps",
+          "cover": "",
+          "description": "Rebalances Gen 1 mechanics, fixes classic glitches, completes the Kanto Pokedex solo, and adds post-game rematches."
+        },
+        {
+          "id": "pkhack-crystal-legacy",
+          "title": "Pokémon Crystal Legacy v1.3.1",
+          "genre": "GBC Hack (BPS)",
+          "year": "2024",
+          "bootCore": "gambatte",
+          "baseKey": "crystal",
+          "baseLabel": "Pokémon Crystal 1.0 (.gbc)",
+          "outExt": ".gbc",
+          "patchUrl": "https://github.com/cRz-Shadows/Pokemon_Crystal_Legacy/releases/download/V1.3.1/Pokemon.Crystal.Legacy.V1.3.1.Patches.zip",
+          "patchEntry": "Pokemon_Crystal_Legacy_USA_1.0_Patch.bps",
+          "cover": "",
+          "description": "Fixes Johto's level curve, makes all 251 Pokemon obtainable, and expands trainer teams while preserving Gen 2 feel."
+        },
+        {
+          "id": "pkhack-emerald-legacy",
+          "title": "Pokémon Emerald Legacy v1.1.4",
+          "genre": "GBA Hack (BPS)",
+          "year": "2025",
+          "bootCore": "mgba",
+          "baseKey": "emerald",
+          "baseLabel": "Pokémon Emerald (.gba)",
+          "outExt": ".gba",
+          "patchUrl": "https://github.com/cRz-Shadows/Pokemon_Emerald_Legacy/releases/download/V1.1.4/Pokemon.Emerald.Legacy.V1.1.4.Patches.zip",
+          "patchEntry": "Pokemon Emerald Legacy V1.1.4 Patch.bps",
+          "cover": "",
+          "description": "Modernizes Hoenn encounters, buffs weaker Pokemon, and lets you catch all 386 species with enhanced post-game."
+        },
+        {
+          "id": "pkhack-polished-crystal",
+          "title": "Pokémon Polished Crystal v3.2.1",
+          "genre": "GBC Hack (IPS)",
+          "year": "2025",
+          "bootCore": "gambatte",
+          "baseKey": "crystal",
+          "baseLabel": "Pokémon Crystal 1.0 (.gbc)",
+          "outExt": ".gbc",
+          "patchUrl": "https://github.com/Rangi42/polishedcrystal/releases/download/v3.2.1/polishedcrystal-3.2.1.ips",
+          "cover": "",
+          "description": "Massive Gen 2 overhaul adding Fairy typing, physical/special split, running shoes, expanded Johto/Kanto, and new forms."
+        },
+        {
+          "id": "pkhack-star-beasts-comet",
+          "title": "Pokémon Star Beasts: Comet v3.06",
+          "genre": "GB Fakemon Hack (IPS)",
+          "year": "2024",
+          "bootCore": "gambatte",
+          "baseKey": "red",
+          "baseLabel": "Pokémon Red (.gb)",
+          "outExt": ".gb",
+          "patchUrl": "https://github.com/StarBeasts/Star-Beasts-Comet/releases/download/3.06/Star.Beasts.-.Comet.Version.zip",
+          "patchEntry": "Star Beasts - Comet Version.ips",
+          "cover": "",
+          "description": "Complete Red overhaul featuring 150+ original Fakemon, brand-new cosmic region, new soundtrack, and custom story."
+        },
+        {
+          "id": "pkhack-carmine-red",
+          "title": "Pokémon Carmine Red v1.1",
+          "genre": "GB Hack (BPS)",
+          "year": "2023",
+          "bootCore": "gambatte",
+          "baseKey": "red",
+          "baseLabel": "Pokémon Red (.gb)",
+          "outExt": ".gb",
+          "patchUrl": "https://github.com/wrulfy/carminered/releases/download/v1.1/carminered-1.1.bps",
+          "cover": "",
+          "description": "Reimagined Kanto adventure built on pokered with rebalanced battles, updated sprites, and quality-of-life fixes."
+        },
+        {
+          "id": "pkhack-poke-black",
+          "title": "Pokémon Black (Creepypasta Edition)",
+          "genre": "GB Hack (BPS)",
+          "year": "2023",
+          "bootCore": "gambatte",
+          "baseKey": "red",
+          "baseLabel": "Pokémon Red (.gb)",
+          "outExt": ".gb",
+          "patchUrl": "https://github.com/Ax461/pokeblack/releases/download/0.07/pokeblack-0.07.bps",
+          "cover": "",
+          "description": "Playable recreation of the infamous Lavender/Ghost creepypasta ROM hack featuring Ghost as your starter."
+        },
+        {
+          "id": "pkhack-red-speedchoice",
+          "title": "Pokémon Red Speedchoice v1.1",
+          "genre": "GB Randomizer Hack (IPS)",
+          "year": "2022",
+          "bootCore": "gambatte",
+          "baseKey": "red",
+          "baseLabel": "Pokémon Red (.gb)",
+          "outExt": ".gb",
+          "patchUrl": "https://github.com/Dabomstew/pokered-speedchoice/releases/download/v1.1/red-speedchoice-v1.1.ips",
+          "cover": "",
+          "description": "Fast-paced race/bingo edition of Pokemon Red with instant text, bike indoors, and customizable options."
+        },
+        {
+          "id": "pkhack-yellow-demake",
+          "title": "Pokémon Yellow Spaceworld Demake",
+          "genre": "GB Demake Hack (BPS)",
+          "year": "2023",
+          "bootCore": "gambatte",
+          "baseKey": "yellow",
+          "baseLabel": "Pokémon Yellow (.gb)",
+          "outExt": ".gb",
+          "patchUrl": "https://github.com/TotalTS/pokeyellowdemake/releases/download/v1.0a/pokeyellowdemake.bps",
+          "cover": "",
+          "description": "Alternative-history Gen 1 ROM hack reimagining how an earlier pre-anime Pokemon Yellow build would have played."
+        },
+        {
+          "id": "pkhack-azoth",
+          "title": "Pokémon Azoth (English Edition)",
+          "genre": "GBA FireRed Hack (BPS)",
+          "year": "2025",
+          "bootCore": "mgba",
+          "baseKey": "firered",
+          "baseLabel": "Pokémon FireRed 1.0 (.gba)",
+          "outExt": ".gba",
+          "patchUrl": "https://github.com/RiFa-Innovation/pkmn-azoth-translation/releases/download/river-v0.5.9/Pokemon-Azoth-English-RIVER-EDITION-v0.5.9.bps",
+          "cover": "",
+          "description": "Translated open-story FireRed overhaul featuring expanded quests, modern battle mechanics, and custom regions."
+        },
+        {
+          "id": "pkhack-fantasma",
+          "title": "Pokémon Fantasma Part I",
+          "genre": "GBA Emerald Hack (BPS)",
+          "year": "2025",
+          "bootCore": "mgba",
+          "baseKey": "emerald",
+          "baseLabel": "Pokémon Emerald (.gba)",
+          "outExt": ".gba",
+          "patchUrl": "https://github.com/BentleySB24/fantasma/releases/download/rc-grass/Fantasma.Part.I.rc.Grass.bps",
+          "cover": "",
+          "description": "Story-driven Emerald villain-team ROM hack where you steal Pokemon abilities and wear opponent disguises."
+        }
+      ]
+    }
+  ]
+}

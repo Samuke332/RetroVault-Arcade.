@@ -1,0 +1,120 @@
+{
+  "playlists": [
+    {
+      "id": "pl-fnaf-lore",
+      "name": "FNaF Soundtracks & Raps",
+      "description": "The Living Tombstone & JT Music Five Nights at Freddy's anthems.",
+      "videoIds": ["vid-fnaf-1-song", "vid-fnaf-rap", "vid-fnaf-2-song", "vid-fnaf-fire", "vid-fnaf-bite"]
+    },
+    {
+      "id": "pl-fnf-mix",
+      "name": "FNF & Rhythm Hits",
+      "description": "Friday Night Funkin' official OST and fan mod soundtracks.",
+      "videoIds": ["vid-fnf-freaky", "vid-fnf-dadbattle", "vid-fnf-ugh", "vid-fnf-whitty"]
+    },
+    {
+      "id": "pl-retro-ost",
+      "name": "Retro Console OSTs",
+      "description": "Classic NES, N64, and Pokemon battle themes.",
+      "videoIds": ["vid-pokemon-champ", "vid-mario-nes", "vid-zelda-oot"]
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-fnaf-1-song",
+      "youtubeId": "l18A5BOTlzE",
+      "title": "Five Nights at Freddy's 1 Song",
+      "channel": "The Living Tombstone",
+      "category": "Horror",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-fnaf-rap",
+      "youtubeId": "W6lG-AH27XQ",
+      "title": "Five Nights at Freddy's Raps (FNAF 1-4)",
+      "channel": "JT Music",
+      "category": "Horror",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-fnaf-2-song",
+      "youtubeId": "gk-aCL6eyGc",
+      "title": "It's Been So Long (FNAF 2 Song)",
+      "channel": "The Living Tombstone",
+      "category": "Horror",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-fnaf-fire",
+      "youtubeId": "AibtyCAhyQE",
+      "title": "Die In A Fire (FNAF 3 Song)",
+      "channel": "The Living Tombstone",
+      "category": "Horror",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-fnaf-bite",
+      "youtubeId": "T0HHAQAdnak",
+      "title": "Join Us For A Bite (FNAF Sister Location)",
+      "channel": "JT Music",
+      "category": "Horror",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-fnf-freaky",
+      "youtubeId": "wmrMTGOoHqY",
+      "title": "Gettin' Freaky — Friday Night Funkin' Main Theme",
+      "channel": "Kawai Sprite",
+      "category": "Rhythm",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-fnf-dadbattle",
+      "youtubeId": "w0WyKTSuX4U",
+      "title": "Dad Battle — Friday Night Funkin' OST",
+      "channel": "Kawai Sprite",
+      "category": "Rhythm",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-fnf-ugh",
+      "youtubeId": "_pLDBCkvyUg",
+      "title": "Ugh — Friday Night Funkin' Week 7 OST",
+      "channel": "Kawai Sprite",
+      "category": "Rhythm",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-fnf-whitty",
+      "youtubeId": "9QLbZrcDFo0",
+      "title": "Ballistic (Whitty Mod Remix) — Friday Night Funkin'",
+      "channel": "RetroSpecter",
+      "category": "Rhythm",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-pokemon-champ",
+      "youtubeId": "nXgAj5KdAC0",
+      "title": "Pokemon Red, Blue & Yellow — Champion Battle Music",
+      "channel": "Pokeli",
+      "category": "Retro OST",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-mario-nes",
+      "youtubeId": "iy3qq7zc4EY",
+      "title": "Super Mario Bros. (NES) — Overworld Theme",
+      "channel": "Retro Soundtrack",
+      "category": "Retro OST",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "vid-zelda-oot",
+      "youtubeId": "xY8U9byTrzI",
+      "title": "The Legend of Zelda: Ocarina of Time — Title Theme",
+      "channel": "Nintendo OST Archive",
+      "category": "Retro OST",
+      "addedAt": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Global Default-Deny Catch-All
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // 2. Primitive & Identity Helpers
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerifiedUser() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'samuke408@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isOptString(data, field, maxLen) {
+      return !(field in data) || (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    function isOptBool(data, field) {
+      return !(field in data) || (data[field] is bool);
+    }
+
+    function isBoundedStringList(arr, maxItems, maxItemLen) {
+      return arr is list
+        && arr.size() <= maxItems
+        && (arr.size() == 0 || (arr[0] is string && arr[0].size() <= maxItemLen));
+    }
+
+    // 3. Entity Validation Blueprints
+    function isValidSiteConfig(data) {
+      return data.keys().hasAll(['siteName', 'announcementEnabled', 'updatedAt', 'updatedBy'])
+        && data.keys().hasOnly([
+          'siteName', 'tagline', 'announcementText', 'announcementEnabled',
+          'defaultTheme', 'defaultProxyHome', 'featuredGameId',
+          'hiddenGameIds', 'hiddenEmulatorIds', 'disclaimerText',
+          'updatedAt', 'updatedBy'
+        ])
+        && data.siteName is string && data.siteName.size() >= 1 && data.siteName.size() <= 80
+        && isOptString(data, 'tagline', 180)
+        && isOptString(data, 'announcementText', 300)
+        && data.announcementEnabled is bool
+        && (!('defaultTheme' in data) || data.defaultTheme in ['dark', 'light', 'win98'])
+        && isOptString(data, 'defaultProxyHome', 500)
+        && isOptString(data, 'featuredGameId', 128)
+        && (!('hiddenGameIds' in data) || isBoundedStringList(data.hiddenGameIds, 150, 128))
+        && (!('hiddenEmulatorIds' in data) || isBoundedStringList(data.hiddenEmulatorIds, 150, 128))
+        && isOptString(data, 'disclaimerText', 400)
+        && data.updatedAt is timestamp && data.updatedAt == request.time
+        && data.updatedBy is string && data.updatedBy == request.auth.uid && data.updatedBy.size() <= 128;
+    }
+
+    function isValidGameOverride(data, gameId) {
+      return data.keys().hasAll(['id', 'catalog', 'mode', 'published', 'hidden', 'title', 'category', 'updatedAt', 'updatedBy'])
+        && data.keys().hasOnly([
+          'id', 'catalog', 'mode', 'published', 'hidden', 'featured',
+          'title', 'category', 'repo', 'year', 'src', 'iframe', 'poster',
+          'controls', 'description', 'updatedAt', 'updatedBy'
+        ])
+        && data.id is string && data.id == gameId && isValidId(data.id)
+        && data.catalog in ['games', 'fnf', 'fnaf']
+        && data.mode in ['override', 'custom']
+        && data.published is bool
+        && data.hidden is bool
+        && isOptBool(data, 'featured')
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 120
+        && data.category is string && data.category.size() >= 1 && data.category.size() <= 60
+        && isOptString(data, 'repo', 160)
+        && isOptString(data, 'year', 16)
+        && isOptString(data, 'src', 1000)
+        && isOptString(data, 'iframe', 1500)
+        && isOptString(data, 'poster', 1000)
+        && isOptString(data, 'controls', 240)
+        && isOptString(data, 'description', 500)
+        && data.updatedAt is timestamp && data.updatedAt == request.time
+        && data.updatedBy is string && data.updatedBy == request.auth.uid && data.updatedBy.size() <= 128;
+    }
+
+    function isValidEmulatorOverride(data, romId) {
+      return data.keys().hasAll(['id', 'systemId', 'mode', 'published', 'hidden', 'title', 'genre', 'core', 'updatedAt', 'updatedBy'])
+        && data.keys().hasOnly([
+          'id', 'systemId', 'mode', 'published', 'hidden',
+          'title', 'genre', 'core', 'url', 'patchUrl', 'baseRomHint',
+          'poster', 'description', 'updatedAt', 'updatedBy'
+        ])
+        && data.id is string && data.id == romId && isValidId(data.id)
+        && data.systemId is string && isValidId(data.systemId) && data.systemId.size() <= 40
+        && data.mode in ['override', 'custom']
+        && data.published is bool
+        && data.hidden is bool
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 120
+        && data.genre is string && data.genre.size() >= 1 && data.genre.size() <= 60
+        && data.core is string && data.core.size() >= 1 && data.core.size() <= 40
+        && isOptString(data, 'url', 1000)
+        && isOptString(data, 'patchUrl', 1000)
+        && isOptString(data, 'baseRomHint', 120)
+        && isOptString(data, 'poster', 1000)
+        && isOptString(data, 'description', 500)
+        && data.updatedAt is timestamp && data.updatedAt == request.time
+        && data.updatedBy is string && data.updatedBy == request.auth.uid && data.updatedBy.size() <= 128;
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'uid', 'displayName', 'email', 'photoURL', 'gamerTag', 'bio',
+          'favoriteIds', 'createdAt', 'updatedAt'
+        ])
+        && data.uid is string && data.uid == userId && data.uid == request.auth.uid && data.uid.size() <= 128
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && data.email is string && data.email.size() <= 160
+        && isOptString(data, 'photoURL', 1000)
+        && isOptString(data, 'gamerTag', 40)
+        && isOptString(data, 'bio', 240)
+        && (!('favoriteIds' in data) || isBoundedStringList(data.favoriteIds, 200, 128))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp && data.updatedAt == request.time;
+    }
+
+    function isValidUserPreferences(data, userId) {
+      return data.keys().hasAll(['uid', 'theme', 'updatedAt'])
+        && data.keys().hasOnly([
+          'uid', 'theme', 'proxyMode', 'ffSpeed', 'tabCloak', 'customCloakTitle',
+          'crtOverlay', 'soundFx', 'panicEnabled', 'panicKey', 'panicMode', 'panicUrl',
+          'autoFullscreen', 'preventAccidentalClose', 'reduceMotion', 'compactGrid',
+          'defaultTab', 'searchEngine', 'updatedAt'
+        ])
+        && data.uid is string && data.uid == userId && data.uid == request.auth.uid && data.uid.size() <= 128
+        && data.theme in ['dark', 'light', 'win98']
+        && (!('proxyMode' in data) || data.proxyMode in ['auto', 'always', 'direct'])
+        && (!('ffSpeed' in data) || (data.ffSpeed is number && data.ffSpeed >= 1 && data.ffSpeed <= 8))
+        && isOptString(data, 'tabCloak', 40)
+        && isOptString(data, 'customCloakTitle', 120)
+        && isOptBool(data, 'crtOverlay')
+        && isOptBool(data, 'soundFx')
+        && isOptBool(data, 'panicEnabled')
+        && isOptString(data, 'panicKey', 24)
+        && (!('panicMode' in data) || data.panicMode in ['decoy', 'redirect'])
+        && isOptString(data, 'panicUrl', 500)
+        && isOptBool(data, 'autoFullscreen')
+        && isOptBool(data, 'preventAccidentalClose')
+        && isOptBool(data, 'reduceMotion')
+        && isOptBool(data, 'compactGrid')
+        && isOptString(data, 'defaultTab', 24)
+        && isOptString(data, 'searchEngine', 24)
+        && data.updatedAt is timestamp && data.updatedAt == request.time;
+    }
+
+    function isValidUserCustomGame(data, userId, gameId) {
+      return data.keys().hasAll(['id', 'uid', 'title', 'category', 'src', 'updatedAt'])
+        && data.keys().hasOnly([
+          'id', 'uid', 'title', 'category', 'repo', 'year', 'src',
+          'iframe', 'poster', 'controls', 'description', 'updatedAt'
+        ])
+        && data.id is string && data.id == gameId && isValidId(data.id)
+        && data.uid is string && data.uid == userId && data.uid == request.auth.uid && data.uid.size() <= 128
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 120
+        && data.category is string && data.category.size() >= 1 && data.category.size() <= 60
+        && isOptString(data, 'repo', 160)
+        && isOptString(data, 'year', 16)
+        && data.src is string && data.src.size() <= 1000
+        && isOptString(data, 'iframe', 1500)
+        && isOptString(data, 'poster', 1000)
+        && isOptString(data, 'controls', 240)
+        && isOptString(data, 'description', 500)
+        && data.updatedAt is timestamp && data.updatedAt == request.time;
+    }
+
+    function isValidUserVideo(data, userId, videoId) {
+      return data.keys().hasAll(['id', 'uid', 'title', 'youtubeId', 'updatedAt'])
+        && data.keys().hasOnly([
+          'id', 'uid', 'title', 'youtubeId', 'channel', 'duration', 'category', 'updatedAt'
+        ])
+        && data.id is string && data.id == videoId && isValidId(data.id)
+        && data.uid is string && data.uid == userId && data.uid == request.auth.uid && data.uid.size() <= 128
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 140
+        && data.youtubeId is string && data.youtubeId.size() >= 6 && data.youtubeId.size() <= 32
+        && isOptString(data, 'channel', 80)
+        && isOptString(data, 'duration', 24)
+        && isOptString(data, 'category', 60)
+        && data.updatedAt is timestamp && data.updatedAt == request.time;
+    }
+
+    function isValidUserPlaylist(data, userId, playlistId) {
+      return data.keys().hasAll(['id', 'uid', 'name', 'videoIds', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'uid', 'name', 'description', 'videoIds', 'updatedAt'])
+        && data.id is string && data.id == playlistId && isValidId(data.id)
+        && data.uid is string && data.uid == userId && data.uid == request.auth.uid && data.uid.size() <= 128
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 100
+        && isOptString(data, 'description', 240)
+        && isBoundedStringList(data.videoIds, 200, 128)
+        && data.updatedAt is timestamp && data.updatedAt == request.time;
+    }
+
+    function hasParentUserProfile(userId) {
+      return exists(/databases/$(database)/documents/userProfiles/$(userId))
+        && get(/databases/$(database)/documents/userProfiles/$(userId)).data.uid == request.auth.uid;
+    }
+
+    // 4. Collection Rules
+    match /test/{docId} {
+      allow get: if docId == 'connection';
+    }
+
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && (isOwner(adminId) || isAdmin());
+      allow list, create, update, delete: if false;
+    }
+
+    match /siteConfig/{configId} {
+      allow get: if isValidId(configId) && configId == 'global';
+      allow list: if false;
+      allow create, update: if isValidId(configId) && configId == 'global' && isAdmin() && isValidSiteConfig(incoming());
+      allow delete: if false;
+    }
+
+    match /gameOverrides/{gameId} {
+      allow get: if isValidId(gameId) && (resource == null || existing().published == true || isAdmin());
+      allow list: if resource.data.published == true || isAdmin();
+      allow create: if isValidId(gameId) && isAdmin() && isValidGameOverride(incoming(), gameId);
+      allow update: if isValidId(gameId) && isAdmin() && isValidGameOverride(incoming(), gameId) && incoming().id == existing().id;
+      allow delete: if isValidId(gameId) && isAdmin();
+    }
+
+    match /emulatorOverrides/{romId} {
+      allow get: if isValidId(romId) && (resource == null || existing().published == true || isAdmin());
+      allow list: if resource.data.published == true || isAdmin();
+      allow create: if isValidId(romId) && isAdmin() && isValidEmulatorOverride(incoming(), romId);
+      allow update: if isValidId(romId) && isAdmin() && isValidEmulatorOverride(incoming(), romId) && incoming().id == existing().id;
+      allow delete: if isValidId(romId) && isAdmin();
+    }
+
+    match /userProfiles/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isSignedIn() && (existing().uid == request.auth.uid || isAdmin());
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time;
+      allow update: if isValidId(userId)
+        && (isOwner(userId) || isAdmin())
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && (
+          isAdmin() ||
+          incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'gamerTag', 'bio', 'favoriteIds', 'updatedAt'])
+        );
+      allow delete: if isValidId(userId) && isAdmin();
+
+      match /vault/{prefId} {
+        allow get: if isValidId(prefId) && (isOwner(userId) || isAdmin());
+        allow list: if isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(prefId)
+          && prefId == 'preferences'
+          && isOwner(userId)
+          && isValidUserPreferences(incoming(), userId)
+          && hasParentUserProfile(userId);
+        allow update: if isValidId(prefId)
+          && prefId == 'preferences'
+          && (isOwner(userId) || isAdmin())
+          && isValidUserPreferences(incoming(), userId)
+          && incoming().uid == existing().uid
+          && (
+            isAdmin() ||
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'theme', 'proxyMode', 'ffSpeed', 'tabCloak', 'customCloakTitle',
+              'crtOverlay', 'soundFx', 'panicEnabled', 'panicKey', 'panicMode', 'panicUrl',
+              'autoFullscreen', 'preventAccidentalClose', 'reduceMotion', 'compactGrid',
+              'defaultTab', 'searchEngine', 'updatedAt'
+            ])
+          );
+        allow delete: if isValidId(prefId) && (isOwner(userId) || isAdmin());
+      }
+
+      match /customGames/{gameId} {
+        allow get: if isValidId(gameId) && (isOwner(userId) || isAdmin());
+        allow list: if isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(gameId)
+          && isOwner(userId)
+          && isValidUserCustomGame(incoming(), userId, gameId)
+          && hasParentUserProfile(userId);
+        allow update: if isValidId(gameId)
+          && (isOwner(userId) || isAdmin())
+          && isValidUserCustomGame(incoming(), userId, gameId)
+          && incoming().id == existing().id
+          && incoming().uid == existing().uid
+          && (
+            isAdmin() ||
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'title', 'category', 'repo', 'year', 'src', 'iframe', 'poster',
+              'controls', 'description', 'updatedAt'
+            ])
+          );
+        allow delete: if isValidId(gameId) && (isOwner(userId) || isAdmin());
+      }
+
+      match /videos/{videoId} {
+        allow get: if isValidId(videoId) && (isOwner(userId) || isAdmin());
+        allow list: if isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(videoId)
+          && isOwner(userId)
+          && isValidUserVideo(incoming(), userId, videoId)
+          && hasParentUserProfile(userId);
+        allow update: if isValidId(videoId)
+          && (isOwner(userId) || isAdmin())
+          && isValidUserVideo(incoming(), userId, videoId)
+          && incoming().id == existing().id
+          && incoming().uid == existing().uid
+          && (
+            isAdmin() ||
+            incoming().diff(existing()).affectedKeys().hasOnly(['title', 'youtubeId', 'channel', 'duration', 'category', 'updatedAt'])
+          );
+        allow delete: if isValidId(videoId) && (isOwner(userId) || isAdmin());
+      }
+
+      match /playlists/{playlistId} {
+        allow get: if isValidId(playlistId) && (isOwner(userId) || isAdmin());
+        allow list: if isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(playlistId)
+          && isOwner(userId)
+          && isValidUserPlaylist(incoming(), userId, playlistId)
+          && hasParentUserProfile(userId);
+        allow update: if isValidId(playlistId)
+          && (isOwner(userId) || isAdmin())
+          && isValidUserPlaylist(incoming(), userId, playlistId)
+          && incoming().id == existing().id
+          && incoming().uid == existing().uid
+          && (
+            isAdmin() ||
+            incoming().diff(existing()).affectedKeys().hasOnly(['name', 'description', 'videoIds', 'updatedAt'])
+          );
+        allow delete: if isValidId(playlistId) && (isOwner(userId) || isAdmin());
+      }
+    }
+  }
+}

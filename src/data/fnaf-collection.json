@@ -1,0 +1,110 @@
+[
+  {
+    "id": "frickbears-3",
+    "title": "Five Nights at Frickbear's 3",
+    "category": "Frickbear's",
+    "repo": "Reeyuki/frickbears3port",
+    "year": "2024",
+    "src": "https://reeyuki.github.io/frickbears3port/",
+    "iframe": "<iframe src=\"https://reeyuki.github.io/frickbears3port/\" title=\"Five Nights at Frickbear's 3\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_frickbears_three_1796340310855.jpg",
+    "controls": "Mouse click cameras, vents, and audio lures",
+    "description": "HTML5 web port of the Four Layers Down survival horror experience hosted directly from Reeyuki's GitHub repository."
+  },
+  {
+    "id": "fnaf-1",
+    "title": "Five Nights at Freddy's",
+    "category": "Classic FNaF (1–4)",
+    "repo": "irv77/hd_fnaf",
+    "year": "2014",
+    "src": "https://irv77.github.io/hd_fnaf/1/",
+    "iframe": "<iframe src=\"https://irv77.github.io/hd_fnaf/1/\" title=\"Five Nights at Freddy's\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_fnaf_collection_1796340311566.jpg",
+    "controls": "Mouse to toggle doors, lights, and camera monitor",
+    "description": "Original Freddy Fazbear's Pizza night-shift survival port from irv77's HTML5 collection."
+  },
+  {
+    "id": "fnaf-2",
+    "title": "Five Nights at Freddy's 2",
+    "category": "Classic FNaF (1–4)",
+    "repo": "irv77/hd_fnaf",
+    "year": "2014",
+    "src": "https://irv77.github.io/hd_fnaf/2/",
+    "iframe": "<iframe src=\"https://irv77.github.io/hd_fnaf/2/\" title=\"Five Nights at Freddy's 2\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_fnaf_collection_1796340311566.jpg",
+    "controls": "Mouse for mask, flashlight, and music box winding",
+    "description": "No doors, just a Freddy mask and flashlight to survive the Toy animatronics through 6 AM."
+  },
+  {
+    "id": "fnaf-3",
+    "title": "Five Nights at Freddy's 3",
+    "category": "Classic FNaF (1–4)",
+    "repo": "irv77/hd_fnaf",
+    "year": "2015",
+    "src": "https://irv77.github.io/hd_fnaf/3/",
+    "iframe": "<iframe src=\"https://irv77.github.io/hd_fnaf/3/\" title=\"Five Nights at Freddy's 3\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_fnaf_collection_1796340311566.jpg",
+    "controls": "Mouse for camera feeds, vent seals, and system reboot",
+    "description": "Fazbear's Fright horror attraction HTML5 port featuring Springtrap and phantom system failures."
+  },
+  {
+    "id": "fnaf-4",
+    "title": "Five Nights at Freddy's 4",
+    "category": "Classic FNaF (1–4)",
+    "repo": "irv77/hd_fnaf",
+    "year": "2015",
+    "src": "https://irv77.github.io/hd_fnaf/4/",
+    "iframe": "<iframe src=\"https://irv77.github.io/hd_fnaf/4/\" title=\"Five Nights at Freddy's 4\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_fnaf_collection_1796340311566.jpg",
+    "controls": "Mouse click doors, closet, bed; hold Shift for flashlight",
+    "description": "Audio-driven bedroom survival port — listen closely for breathing at the hallways before flashing."
+  },
+  {
+    "id": "fnaf-sister-location",
+    "title": "FNaF: Sister Location",
+    "category": "Spin-offs & Simulators",
+    "repo": "irv77/hd_fnaf",
+    "year": "2016",
+    "src": "https://irv77.github.io/hd_fnaf/sl/",
+    "iframe": "<iframe src=\"https://irv77.github.io/hd_fnaf/sl/\" title=\"FNaF: Sister Location\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_frickbears_three_1796340310855.jpg",
+    "controls": "Mouse and keyboard prompts across Circus Baby's facility",
+    "description": "Story-driven Circus Baby's Entertainment & Rental HTML5 web port from irv77/hd_fnaf."
+  },
+  {
+    "id": "fnaf-ucn",
+    "title": "Ultimate Custom Night",
+    "category": "Spin-offs & Simulators",
+    "repo": "irv77/hd_fnaf",
+    "year": "2018",
+    "src": "https://irv77.github.io/hd_fnaf/ucn/",
+    "iframe": "<iframe src=\"https://irv77.github.io/hd_fnaf/ucn/\" title=\"Ultimate Custom Night\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_fnaf_collection_1796340311566.jpg",
+    "controls": "Mouse + A/D/W/S doors, Spacebar fan, 1-6 office tools",
+    "description": "50 animatronics, adjustable AI levels from 0 to 20, and classic office management tools."
+  },
+  {
+    "id": "fnaf-pizzeria-sim",
+    "title": "Freddy Fazbear's Pizzeria Simulator",
+    "category": "Spin-offs & Simulators",
+    "repo": "irv77/hd_fnaf",
+    "year": "2017",
+    "src": "https://irv77.github.io/hd_fnaf/ps/",
+    "iframe": "<iframe src=\"https://irv77.github.io/hd_fnaf/ps/\" title=\"Freddy Fazbear's Pizzeria Simulator\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_frickbears_three_1796340310855.jpg",
+    "controls": "Mouse for tycoon builder and terminal survival tasks",
+    "description": "Daytime pizzeria management paired with tense nighttime salvage and terminal shifts."
+  },
+  {
+    "id": "fnaf-world",
+    "title": "FNaF World",
+    "category": "Spin-offs & Simulators",
+    "repo": "irv77/hd_fnaf",
+    "year": "2016",
+    "src": "https://irv77.github.io/hd_fnaf/w/",
+    "iframe": "<iframe src=\"https://irv77.github.io/hd_fnaf/w/\" title=\"FNaF World\" allowfullscreen loading=\"lazy\"></iframe>",
+    "poster": "/src/assets/images/poster_fnaf_collection_1796340311566.jpg",
+    "controls": "WASD / Arrow keys to explore, Mouse for turn-based skills",
+    "description": "Turn-based RPG spin-off starring the full Fazbear roster in Animatronica."
+  }
+]

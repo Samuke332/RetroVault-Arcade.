@@ -1,0 +1,521 @@
+{
+  "entities": {
+    "SiteConfig": {
+      "title": "Global Site Configuration",
+      "description": "Owner-controlled global arcade configuration, announcements, and hidden catalog filters applied for all visitors.",
+      "type": "object",
+      "properties": {
+        "siteName": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Custom arcade brand heading"
+        },
+        "tagline": {
+          "type": "string",
+          "maxLength": 180,
+          "description": "Global site subtitle"
+        },
+        "announcementText": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "Global banner message shown to visitors"
+        },
+        "announcementEnabled": {
+          "type": "boolean",
+          "description": "Whether the global announcement banner is displayed"
+        },
+        "defaultTheme": {
+          "type": "string",
+          "enum": ["dark", "light", "win98"],
+          "description": "Default theme for new visitors"
+        },
+        "defaultProxyHome": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Default homepage URL for the inbuilt web proxy"
+        },
+        "featuredGameId": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "Featured game ID highlighted by the owner"
+        },
+        "hiddenGameIds": {
+          "type": "array",
+          "description": "Bounded list of game IDs hidden globally from visitors"
+        },
+        "hiddenEmulatorIds": {
+          "type": "array",
+          "description": "Bounded list of emulator ROM IDs hidden globally from visitors"
+        },
+        "disclaimerText": {
+          "type": "string",
+          "maxLength": 400,
+          "description": "Site-wide bottom disclaimer copy"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last update"
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "UID of owner admin who last saved"
+        }
+      },
+      "required": ["siteName", "announcementEnabled", "updatedAt", "updatedBy"]
+    },
+    "GameOverride": {
+      "title": "Global HTML5 Game Override or Custom Entry",
+      "description": "Persistent owner-authored changes to posters, descriptions, titles, URLs, or newly published HTML5 games across Games, FNF, and FNaF tabs.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "catalog": {
+          "type": "string",
+          "enum": ["games", "fnf", "fnaf"]
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["override", "custom"]
+        },
+        "published": {
+          "type": "boolean"
+        },
+        "hidden": {
+          "type": "boolean"
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "category": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "repo": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "year": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "src": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "iframe": {
+          "type": "string",
+          "maxLength": 1500
+        },
+        "poster": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "controls": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 128
+        }
+      },
+      "required": ["id", "catalog", "mode", "published", "hidden", "title", "category", "updatedAt", "updatedBy"]
+    },
+    "EmulatorOverride": {
+      "title": "Global Emulator ROM Override or Custom Entry",
+      "description": "Persistent owner-authored changes to console ROM posters, descriptions, cores, ROM URLs, or new emulator games.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "systemId": {
+          "type": "string",
+          "maxLength": 40,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["override", "custom"]
+        },
+        "published": {
+          "type": "boolean"
+        },
+        "hidden": {
+          "type": "boolean"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "genre": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "core": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "url": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "patchUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "baseRomHint": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "poster": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 128
+        }
+      },
+      "required": ["id", "systemId", "mode", "published", "hidden", "title", "genre", "core", "updatedAt", "updatedBy"]
+    },
+    "UserProfile": {
+      "title": "Private User Account Profile",
+      "description": "Authenticated user profile with strict PII isolation and favorite game IDs.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "gamerTag": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "bio": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "favoriteIds": {
+          "type": "array",
+          "description": "Bounded list of favorited game/ROM IDs"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "email", "createdAt", "updatedAt"]
+    },
+    "UserPreferences": {
+      "title": "User Unblocked Site Preferences",
+      "description": "Per-account synced settings (theme, tab cloak, panic key, proxy routing, emulator speed).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "theme": {
+          "type": "string",
+          "enum": ["dark", "light", "win98"]
+        },
+        "proxyMode": {
+          "type": "string",
+          "enum": ["auto", "always", "direct"]
+        },
+        "ffSpeed": {
+          "type": "number"
+        },
+        "tabCloak": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "customCloakTitle": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "crtOverlay": {
+          "type": "boolean"
+        },
+        "soundFx": {
+          "type": "boolean"
+        },
+        "panicEnabled": {
+          "type": "boolean"
+        },
+        "panicKey": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "panicMode": {
+          "type": "string",
+          "enum": ["decoy", "redirect"]
+        },
+        "panicUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "autoFullscreen": {
+          "type": "boolean"
+        },
+        "preventAccidentalClose": {
+          "type": "boolean"
+        },
+        "reduceMotion": {
+          "type": "boolean"
+        },
+        "compactGrid": {
+          "type": "boolean"
+        },
+        "defaultTab": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "searchEngine": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "theme", "updatedAt"]
+    },
+    "UserCustomGame": {
+      "title": "User Account Custom Game",
+      "description": "User-saved custom iframe or GitHub HTML game synced across logins.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "category": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "repo": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "year": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "src": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "iframe": {
+          "type": "string",
+          "maxLength": 1500
+        },
+        "poster": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "controls": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "uid", "title", "category", "src", "updatedAt"]
+    },
+    "UserVideo": {
+      "title": "User Account Saved Video",
+      "description": "User-saved YouTube video entry synced to their account.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "youtubeId": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "channel": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "duration": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "category": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "uid", "title", "youtubeId", "updatedAt"]
+    },
+    "UserPlaylist": {
+      "title": "User Account Video Playlist",
+      "description": "User-created video playlist synced to their account.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "videoIds": {
+          "type": "array",
+          "description": "Bounded list of video IDs"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "uid", "name", "videoIds", "updatedAt"]
+    },
+    "AdminRecord": {
+      "title": "Admin RBAC Entry",
+      "description": "Explicit admin UID allowlist document.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "role": {
+          "type": "string",
+          "enum": ["owner"]
+        }
+      },
+      "required": ["uid", "email", "role"]
+    }
+  },
+  "firestore": {
+    "/siteConfig/{configId}": {
+      "schema": { "$ref": "#/entities/SiteConfig" },
+      "description": "Global site configuration & announcement banner (public read on 'global', admin-only write)"
+    },
+    "/gameOverrides/{gameId}": {
+      "schema": { "$ref": "#/entities/GameOverride" },
+      "description": "Global HTML5 game overrides and custom dev-published games across Games, FNF, and FNaF"
+    },
+    "/emulatorOverrides/{romId}": {
+      "schema": { "$ref": "#/entities/EmulatorOverride" },
+      "description": "Global emulator ROM overrides and dev-published ROMs/hacks across console systems"
+    },
+    "/userProfiles/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user account profiles with strict owner/admin PII isolation"
+    },
+    "/userProfiles/{userId}/vault/{prefId}": {
+      "schema": { "$ref": "#/entities/UserPreferences" },
+      "description": "User synced site & unblocked privacy settings"
+    },
+    "/userProfiles/{userId}/customGames/{gameId}": {
+      "schema": { "$ref": "#/entities/UserCustomGame" },
+      "description": "User personal custom HTML games synced to their account"
+    },
+    "/userProfiles/{userId}/videos/{videoId}": {
+      "schema": { "$ref": "#/entities/UserVideo" },
+      "description": "User personal saved YouTube videos synced to their account"
+    },
+    "/userProfiles/{userId}/playlists/{playlistId}": {
+      "schema": { "$ref": "#/entities/UserPlaylist" },
+      "description": "User personal video playlists synced to their account"
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Server-managed admin roles lookup"
+    }
+  }
+}
